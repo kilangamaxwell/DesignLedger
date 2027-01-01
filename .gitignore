@@ -1,0 +1,5 @@
+data/
+*.class
+__pycache__/
+*.log
+.DS_Store

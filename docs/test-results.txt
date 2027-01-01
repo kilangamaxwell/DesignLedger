@@ -1,0 +1,11 @@
+test_01_route_and_validation (__main__.Cluster.test_01_route_and_validation) ... ok
+test_02_global_query (__main__.Cluster.test_02_global_query) ... ok
+test_03_cache_replay_and_update (__main__.Cluster.test_03_cache_replay_and_update) ... ok
+test_04_optimistic_concurrency (__main__.Cluster.test_04_optimistic_concurrency) ... ok
+test_05_shard_failure_and_recovery (__main__.Cluster.test_05_shard_failure_and_recovery) ... ok
+test_06_protocol_errors (__main__.Cluster.test_06_protocol_errors) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.973s
+
+OK

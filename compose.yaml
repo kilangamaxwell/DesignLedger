@@ -1,0 +1,22 @@
+services:
+  shard-a:
+    build: .
+    command: ["node", "8081", "/data/assets.tsv"]
+    volumes:
+      - shard-a:/data
+  shard-b:
+    build: .
+    command: ["node", "8081", "/data/assets.tsv"]
+    volumes:
+      - shard-b:/data
+  gateway:
+    build: .
+    command: ["gateway", "8080", "http://shard-a:8081", "http://shard-b:8081"]
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - shard-a
+      - shard-b
+volumes:
+  shard-a:
+  shard-b:
